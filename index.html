@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Kanesha's Dental Studio — Gaur City 2 | Book Appointment</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #f3f7f6; color: #162422; line-height: 1.5; padding-bottom: 36px; }
+    .container { max-width: 480px; margin: 0 auto; background: #fff; min-height: 100vh; box-shadow: 0 4px 24px rgba(0,0,0,0.06); }
+    .hero { background: linear-gradient(135deg, #134e4a, #0f766e); color: #fff; padding: 26px 20px 22px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.18); padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+    .hero h1 { font-size: 22px; font-weight: 700; line-height: 1.25; margin-bottom: 6px; }
+    .hero p { font-size: 14px; opacity: 0.92; margin-bottom: 12px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; }
+    .meta span { background: rgba(255,255,255,0.15); padding: 4px 10px; border-radius: 8px; }
+    .section { padding: 18px 20px; }
+    .section-title { font-size: 16px; font-weight: 700; margin-bottom: 12px; color: #0f766e; }
+    .card { background: #f7fbfa; border: 1px solid #dfecea; border-radius: 16px; padding: 16px; }
+    label { display: block; font-size: 13px; font-weight: 600; margin: 12px 0 6px; color: #2c3e3b; }
+    label:first-of-type { margin-top: 0; }
+    input, select { width: 100%; padding: 11px 12px; border: 1px solid #cce0dd; border-radius: 10px; font-size: 14px; background: #fff; }
+    .slots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+    .slot-btn { padding: 10px; border: 1px solid #cce0dd; border-radius: 10px; background: #fff; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .slot-btn.active { background: #0f766e; color: #fff; border-color: #0f766e; }
+    .cta-btn { width: 100%; margin-top: 16px; padding: 14px; border: none; border-radius: 12px; background: #25D366; color: #fff; font-size: 15px; font-weight: 700; cursor: pointer; }
+    .call-link { display: block; text-align: center; margin-top: 10px; font-size: 13px; color: #0f766e; font-weight: 600; text-decoration: none; }
+    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .service-item { background: #f7fbfa; border: 1px solid #dfecea; border-radius: 12px; padding: 12px; font-size: 13px; font-weight: 600; }
+    .review { background: #f7fbfa; border: 1px solid #dfecea; border-radius: 12px; padding: 13px; margin-bottom: 10px; font-size: 13px; }
+    .stars { color: #f59e0b; margin-bottom: 4px; }
+    .footer { padding: 16px 20px; font-size: 12px; color: #526662; border-top: 1px solid #e6efed; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="badge">⭐ 4.9 Rated • 368 Google Reviews</div>
+      <h1>Dr. Kanesha's Dental Studio</h1>
+      <p>Modern dental implants, painless RCT & specialist gum care in Gaur City 2, Noida Extension.</p>
+      <div class="meta">
+        <span>⏰ 9:00 AM – 9:00 PM Daily</span>
+        <span>👩‍⚕️ Women-Owned</span>
+        <span>📍 Raksha Adella Mart</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Book Appointment on WhatsApp</div>
+      <div class="card">
+        <label for="name">Patient Name</label>
+        <input type="text" id="name" placeholder="Enter your name" />
+
+        <label for="treatment">Select Treatment</label>
+        <select id="treatment">
+          <option value="Dental Implants Consultation">Dental Implants Consultation</option>
+          <option value="Painless Root Canal (RCT)">Painless Root Canal (RCT)</option>
+          <option value="Gum Treatment / Periodontics">Gum Treatment / Periodontics</option>
+          <option value="Dental Cleaning & Checkup">Dental Cleaning & Checkup</option>
+          <option value="Toothache / Urgent Care">Toothache / Urgent Care</option>
+        </select>
+
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" />
+
+        <label>Preferred Time Slot</label>
+        <div class="slots">
+          <button type="button" class="slot-btn active" data-slot="9:00 AM - 12:00 PM">9:00 AM - 12:00 PM</button>
+          <button type="button" class="slot-btn" data-slot="12:00 PM - 3:00 PM">12:00 PM - 3:00 PM</button>
+          <button type="button" class="slot-btn" data-slot="4:00 PM - 6:30 PM">4:00 PM - 6:30 PM</button>
+          <button type="button" class="slot-btn" data-slot="6:30 PM - 9:00 PM">6:30 PM - 9:00 PM</button>
+        </div>
+
+        <button type="button" class="cta-btn" onclick="bookWA()">Confirm Slot on WhatsApp</button>
+        <a class="call-link" href="tel:+919906069379">Or Call Directly: 099060 69379</a>
+      </div>
+    </div>
+
+    <div class="section" style="padding-top:0;">
+      <div class="section-title">Specialist Treatments</div>
+      <div class="services">
+        <div class="service-item">🦷 Dental Implants</div>
+        <div class="service-item">✨ Painless RCT</div>
+        <div class="service-item">🩺 Specialist Gum Care</div>
+        <div class="service-item">😁 Complete Checkup</div>
+      </div>
+    </div>
+
+    <div class="section" style="padding-top:0;">
+      <div class="section-title">What Patients Say</div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        "My implant treatment went very smooth. The staff was so kind and patient with me, and the results are fantastic."
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        "Visited for long-pending gums treatment and RCT. Painless procedure and one of the most modern, spacious clinics in Gaur City 2."
+      </div>
+    </div>
+
+    <div class="footer">
+      <strong>Address:</strong> Unit 504, 5th Floor, Raksha Adella Mart, Sector 16C, Gaur City 2, Noida, UP 201009<br /><br />
+      <strong>Hours:</strong> Open Daily 9:00 AM – 9:00 PM
+    </div>
+  </div>
+
+  <script>
+    const d = document.getElementById("date");
+    const today = new Date().toISOString().split("T")[0];
+    d.value = today; d.min = today;
+    let slot = "9:00 AM - 12:00 PM";
+    document.querySelectorAll(".slot-btn").forEach(b => {
+      b.addEventListener("click", () => {
+        document.querySelectorAll(".slot-btn").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        slot = b.dataset.slot;
+      });
+    });
+    function bookWA() {
+      const n = document.getElementById("name").value.trim() || "Patient";
+      const t = document.getElementById("treatment").value;
+      const dt = d.value || "Today";
+      const msg = "Hi Dr. Kanesha (Dr. Kanesha's Dental Studio), I'd like to book an appointment.\nName: " + n + "\nTreatment: " + t + "\nDate: " + dt + "\nSlot: " + slot;
+      window.open("https://wa.me/919906069379?text=" + encodeURIComponent(msg), "_blank");
+    }
+  </script>
+</body>
+</html>
